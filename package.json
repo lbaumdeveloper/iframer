@@ -1,8 +1,24 @@
 {
-  "name": "iframer",
-  "private": false,
+  "name": "@lbaumorg/iframer",
   "version": "1.0.1",
+  "private": false,
+  "description": "A tiny, fully typed communication library for **parent ↔ iframe** messaging.",
+  "keywords": [
+    "iframer",
+    "frame-communication"
+  ],
+  "homepage": "https://github.com/lbaumdeveloper/iframer#readme",
+  "bugs": {
+    "url": "https://github.com/lbaumdeveloper/iframer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lbaumdeveloper/iframer.git"
+  },
+  "license": "ISC",
+  "author": "lbaum",
   "type": "module",
+  "main": "dist/iframer.js",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
