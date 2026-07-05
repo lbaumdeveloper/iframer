@@ -1,6 +1,6 @@
 {
   "name": "@lbaumorg/iframer",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": false,
   "description": "A tiny, fully typed communication library for **parent ↔ iframe** messaging.",
   "keywords": [
