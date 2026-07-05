@@ -5,10 +5,10 @@ import dts from "vite-plugin-dts";
 export default defineConfig({
   build: {
     lib: {
-      entry: resolve(__dirname, "src/index.ts"),
-      name: "iframer",
+      entry: resolve(__dirname, "iframer.ts"),
+      name: "Iframer",
       fileName: "iframer",
     },
   },
-  plugins: [dts()], // Generates type declarations
+  plugins: [dts()],
 });

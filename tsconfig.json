@@ -19,5 +19,5 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src", "examples/iframe.ts", "examples/parent.ts"]
+  "include": ["iframer.ts"]
 }

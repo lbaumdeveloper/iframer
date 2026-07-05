@@ -9,7 +9,8 @@
   ],
   "exports": {
     "import": "./dist/iframer.js",
-    "require": "./dist/iframer.cjs"
+    "require": "./dist/iframer.cjs",
+    "types": "./dist/iframer.d.ts"
   },
   "homepage": "https://github.com/lbaumdeveloper/iframer#readme",
   "bugs": {
@@ -22,7 +23,7 @@
   "license": "ISC",
   "author": "lbaum",
   "type": "module",
-  "main": "dist/iframer.js",
+  "main": "src/iframer.js",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
