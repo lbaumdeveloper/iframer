@@ -14,15 +14,15 @@ Iframer provides a simple, type-safe API on top of `window.postMessage()` for co
 ## Installation
 
 ```bash
-npm install iframer
+npm install @lbaumorg/iframer
 ```
 
 ```bash
-pnpm add iframer
+pnpm add @lbaumorg/iframer
 ```
 
 ```bash
-yarn add iframer
+yarn add @lbaumorg/iframer
 ```
 
 ---

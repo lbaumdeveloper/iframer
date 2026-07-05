@@ -7,6 +7,10 @@
     "iframer",
     "frame-communication"
   ],
+  "exports": {
+    "import": "./dist/iframer.js",
+    "require": "./dist/iframer.cjs"
+  },
   "homepage": "https://github.com/lbaumdeveloper/iframer#readme",
   "bugs": {
     "url": "https://github.com/lbaumdeveloper/iframer/issues"
