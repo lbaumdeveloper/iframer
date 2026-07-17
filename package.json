@@ -27,7 +27,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "prepublishOnly": "cp package.json README.md dist/"
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
