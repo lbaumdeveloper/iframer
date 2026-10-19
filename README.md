@@ -264,7 +264,6 @@ Works in all modern browsers supporting:
 
 - `window.postMessage`
 - `Promise`
-- `crypto.randomUUID()` (or a compatible polyfill)
 
 ---
 

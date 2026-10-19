@@ -32,6 +32,8 @@ export class Iframer<Send extends MessageMap, Receive extends MessageMap> {
   >();
   private target: Window;
   private targetOrigin: string;
+  private idPrefix = Math.random().toString(36).slice(2);
+  private idCounter = 0;
 
   constructor(target: Window, targetOrigin: string = "*") {
     this.target = target;
@@ -54,7 +56,7 @@ export class Iframer<Send extends MessageMap, Receive extends MessageMap> {
   }
 
   request<K extends keyof Send, R = unknown>(event: K, payload: Send[K]): Promise<R> {
-    const id = crypto.randomUUID();
+    const id = `${this.idPrefix}-${++this.idCounter}`;
 
     const msg: Envelope = {
       type: "request",
